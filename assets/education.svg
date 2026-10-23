@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="231" viewBox="0 0 900 231" role="img" aria-label="education.json">
+<defs><clipPath id="win"><rect width="900" height="231" rx="10"/></clipPath></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.fade{opacity:0;animation:fade .5s ease-out forwards}@keyframes fade{to{opacity:1}}</style>
+<g clip-path="url(#win)">
+<rect width="900" height="231" fill="#0d1117"/>
+<rect width="900" height="38" fill="#161b22"/>
+<rect y="37" width="900" height="1" fill="#30363d"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f56"/><circle cx="42" cy="19" r="6" fill="#ffbd2e"/><circle cx="62" cy="19" r="6" fill="#27c93f"/>
+<text x="450.0" y="24" text-anchor="middle" font-size="13" fill="#8b949e">education.json</text>
+<g class="fade" style="animation-delay:0.15s"><text x="20" y="66" font-size="13" fill="#484f58"> 1</text><text x="56" y="66" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9">{</tspan></text></g>
+<g class="fade" style="animation-delay:0.21s"><text x="20" y="87" font-size="13" fill="#484f58"> 2</text><text x="56" y="87" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9"> </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">&quot;school&quot;</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">&quot;University of Michigan&quot;</tspan><tspan fill="#c9d1d9">,</tspan></text></g>
+<g class="fade" style="animation-delay:0.27s"><text x="20" y="108" font-size="13" fill="#484f58"> 3</text><text x="56" y="108" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9"> </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">&quot;degree&quot;</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">&quot;B.S. in Computer Science, Minor in Statistics&quot;</tspan><tspan fill="#c9d1d9">,</tspan></text></g>
+<g class="fade" style="animation-delay:0.33s"><text x="20" y="129" font-size="13" fill="#484f58"> 4</text><text x="56" y="129" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9"> </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">&quot;gpa&quot;</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">&quot;3.79 / 4.00&quot;</tspan><tspan fill="#c9d1d9">,</tspan></text></g>
+<g class="fade" style="animation-delay:0.39s"><text x="20" y="150" font-size="13" fill="#484f58"> 5</text><text x="56" y="150" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9"> </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">&quot;years&quot;</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">&quot;Aug 2021 - May 2025&quot;</tspan><tspan fill="#c9d1d9">,</tspan></text></g>
+<g class="fade" style="animation-delay:0.45s"><text x="20" y="171" font-size="13" fill="#484f58"> 6</text><text x="56" y="171" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9"> </tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">&quot;location&quot;</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#c9d1d9"> </tspan><tspan fill="#a5d6ff">&quot;Ann Arbor, MI&quot;</tspan></text></g>
+<g class="fade" style="animation-delay:0.51s"><text x="20" y="192" font-size="13" fill="#484f58"> 7</text><text x="56" y="192" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9">}</tspan></text></g>
+</g>
+<rect x=".5" y=".5" width="899" height="230" rx="10" fill="none" stroke="#30363d"/>
+</svg>
