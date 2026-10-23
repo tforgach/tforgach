@@ -23,7 +23,6 @@
 <a href="https://github.com/tforgach/axi-fetch"><img src="assets/proj-axi-fetch.svg" alt="axi-fetch: CLI that turns web pages into compact output for AI agents" width="49%"></a>
 <a href="https://github.com/tforgach/axi-arena"><img src="assets/proj-axi-arena.svg" alt="axi-arena: harness for A/B testing agent tools" width="49%"></a>
 <a href="https://github.com/tforgach/finance-app"><img src="assets/proj-finance-app.svg" alt="finance-app: self-hosted budgeting app" width="49%"></a>
-<a href="https://github.com/tforgach/workout-app"><img src="assets/proj-workout-app.svg" alt="workout-app: workout and nutrition tracker" width="49%"></a>
 
 </div>
 
