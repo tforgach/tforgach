@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="192" viewBox="0 0 440 192" role="img" aria-label="~/projects/rattle-chess">
+<defs><clipPath id="win"><rect width="440" height="192" rx="10"/></clipPath></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.fade{opacity:0;animation:fade .5s ease-out forwards}@keyframes fade{to{opacity:1}}</style>
+<g clip-path="url(#win)">
+<rect width="440" height="192" fill="#0d1117"/>
+<rect width="440" height="38" fill="#161b22"/>
+<rect y="37" width="440" height="1" fill="#30363d"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f56"/><circle cx="42" cy="19" r="6" fill="#ffbd2e"/><circle cx="62" cy="19" r="6" fill="#27c93f"/>
+<text x="220.0" y="24" text-anchor="middle" font-size="13" fill="#8b949e">~/projects/rattle-chess</text>
+<g class="fade" style="animation-delay:.1s"><text x="20" y="66" font-size="15" font-weight="700" fill="#d2a8ff">tforgach/<tspan fill="#a5d6ff">rattle-chess</tspan></text></g>
+<g class="fade" style="animation-delay:0.20s"><text x="20" y="92" font-size="12" fill="#c9d1d9">A chess engine whose moves are proved to be legal, in</text></g>
+<g class="fade" style="animation-delay:0.28s"><text x="20" y="110" font-size="12" fill="#c9d1d9">Rattle: it plays only what a proved referee approves.</text></g>
+<g class="fade" style="animation-delay:0.36s"><text x="20" y="128" font-size="12" fill="#c9d1d9">Play it in the browser at about 400 to 2400 Elo, and</text></g>
+<g class="fade" style="animation-delay:0.44s"><text x="20" y="146" font-size="12" fill="#c9d1d9">review your games.</text></g>
+<rect x="20" y="157" width="59" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="28" y="171" font-size="11" fill="#8b949e">Rattle</text>
+<rect x="85" y="157" width="59" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="93" y="171" font-size="11" fill="#8b949e">proofs</text>
+<rect x="150" y="157" width="38" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="158" y="171" font-size="11" fill="#8b949e">UCI</text>
+<circle cx="350" cy="167" r="5" fill="#dea584"/><text x="360" y="171" font-size="11" fill="#8b949e">Rust</text>
+</g>
+<rect x=".5" y=".5" width="439" height="191" rx="10" fill="none" stroke="#30363d"/>
+</svg>

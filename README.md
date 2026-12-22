@@ -23,6 +23,7 @@
 <a href="https://github.com/tforgach/travis-mcp"><img src="assets/proj-travis-mcp.svg" alt="travis-mcp: live MCP server that answers questions about my background" width="49%"></a>
 <a href="https://github.com/tforgach/axi-fetch"><img src="assets/proj-axi-fetch.svg" alt="axi-fetch: CLI that turns web pages into compact output for AI agents" width="49%"></a>
 <a href="https://github.com/tforgach/axi-arena"><img src="assets/proj-axi-arena.svg" alt="axi-arena: harness for A/B testing agent tools" width="49%"></a>
+<a href="https://github.com/tforgach/rattle-chess"><img src="assets/proj-rattle-chess.svg" alt="rattle-chess: chess engine whose moves are proved to be legal" width="49%"></a>
 <a href="https://github.com/tforgach/finance-app"><img src="assets/proj-finance-app.svg" alt="finance-app: self-hosted budgeting app" width="49%"></a>
 <a href="https://github.com/tforgach/sysdesign-dojo"><img src="assets/proj-sysdesign-dojo.svg" alt="sysdesign-dojo: AI-interviewer system design practice app" width="49%"></a>
 
