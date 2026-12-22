@@ -10,7 +10,7 @@
 <text x="20" y="78" font-size="15" fill="#7ee787" clip-path="url(#t0)">$ whoami</text>
 <text x="20" y="128" font-size="40" fill="#f0f6fc" font-weight="700" clip-path="url(#t1)">Travis Forgach</text>
 <text x="20" y="172" font-size="15" fill="#7ee787" clip-path="url(#t2)">$ cat role.txt</text>
-<text x="20" y="200" font-size="18" fill="#d2a8ff" clip-path="url(#t3)">Software Engineer, AI Enablement @ Ally Financial</text>
+<text x="20" y="200" font-size="18" fill="#d2a8ff" clip-path="url(#t3)">Software Engineer @ Ally Financial</text>
 <text x="20" y="244" font-size="15" fill="#7ee787" clip-path="url(#t4)">$ echo $STACK</text>
 <text x="20" y="272" font-size="16" fill="#a5d6ff" clip-path="url(#t5)">Python · TypeScript · FastAPI · React · AWS · LLM agents</text>
 <text x="20" y="304" font-size="15" fill="#7ee787" visibility="hidden">$<set attributeName="visibility" to="visible" begin="8.9s"/></text>

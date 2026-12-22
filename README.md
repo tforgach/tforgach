@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="travis@forgach: ~  |  Travis Forgach, Software Engineer, AI Enablement @ Ally Financial" width="100%">
+<img src="assets/header.svg" alt="travis@forgach: ~  |  Travis Forgach, Software Engineer @ Ally Financial" width="100%">
 
 [about](#about) · [experience](#experience) · [projects](#projects) · [research](#research) · [skills](#skills) · [education](#education) · [contact](#contact)
+
+**Ask your AI assistant about me:** [travis-mcp.vercel.app](https://travis-mcp.vercel.app)
 
 </div>
 
 ## about
 
-<img src="assets/about.svg" alt="about.py: Software Engineer at Ally Financial building Ally.ai, an internal GenAI platform with about 11,000 users" width="100%">
+<img src="assets/about.svg" alt="about.py: Software Engineer at Ally Financial building AI products and agent tools" width="100%">
 
 ## experience
 
@@ -18,11 +20,11 @@
 
 <div align="center">
 
-<a href="https://github.com/tforgach/sysdesign-dojo"><img src="assets/proj-sysdesign-dojo.svg" alt="sysdesign-dojo: AI-interviewer system design practice app" width="49%"></a>
-
+<a href="https://github.com/tforgach/travis-mcp"><img src="assets/proj-travis-mcp.svg" alt="travis-mcp: live MCP server that answers questions about my background" width="49%"></a>
 <a href="https://github.com/tforgach/axi-fetch"><img src="assets/proj-axi-fetch.svg" alt="axi-fetch: CLI that turns web pages into compact output for AI agents" width="49%"></a>
 <a href="https://github.com/tforgach/axi-arena"><img src="assets/proj-axi-arena.svg" alt="axi-arena: harness for A/B testing agent tools" width="49%"></a>
 <a href="https://github.com/tforgach/finance-app"><img src="assets/proj-finance-app.svg" alt="finance-app: self-hosted budgeting app" width="49%"></a>
+<a href="https://github.com/tforgach/sysdesign-dojo"><img src="assets/proj-sysdesign-dojo.svg" alt="sysdesign-dojo: AI-interviewer system design practice app" width="49%"></a>
 
 </div>
 
@@ -31,7 +33,7 @@
 <img src="assets/papers.svg" alt="papers.bib: two 2023 conference papers on self-driving algorithms and V2X roadside-unit object awareness" width="100%">
 
 - [IEEE Xplore: Comparing Traditional Computer Vision Algorithms and Deep CNNs as Self Driving Algorithms](https://doi.org/10.1109/URTC60662.2023.10534995)
-- [Academia.edu: Vehicle-to-Everything Communication Using a Roadside Unit for Over-the-Horizon Object Awareness](https://www.academia.edu/124229696/Vehicle_to_Everything_Communication_Using_a_Roadside_Unit_for_Over_the_Horizon_Object_Awareness)
+- [IEOM: Vehicle-to-Everything Communication Using a Roadside Unit for Over-the-Horizon Object Awareness](https://par.nsf.gov/servlets/purl/10576887)
 
 ## skills
 
@@ -45,6 +47,6 @@
 
 <div align="center">
 
-[linkedin.com/in/travis-forgach-147b79228](https://www.linkedin.com/in/travis-forgach-147b79228/) · [t4gach@gmail.com](mailto:t4gach@gmail.com) · Charlotte, NC (open to relocation)
+[linkedin.com/in/travis-forgach-147b79228](https://www.linkedin.com/in/travis-forgach-147b79228/) · [t4gach@gmail.com](mailto:t4gach@gmail.com)
 
 </div>
